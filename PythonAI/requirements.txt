@@ -1,0 +1,16 @@
+﻿# Core AI server, monocular depth inference (CNN + Ridge fallback),
+# obstacle detection, and terrain coverage planning
+Flask>=3.0.0
+numpy>=2.0.0
+opencv-python>=4.10.0
+Pillow>=10.0.0
+torch>=2.5.0
+
+# Training, model evaluation, diagnostics, and test suite dependencies
+matplotlib>=3.9.0
+psutil>=6.0.0
+requests>=2.31.0
+pytest>=8.0.0
+
+# Optional: offline PLY mesh verification in tests/test_lunar_rover_system.py
+# open3d>=0.18.0

@@ -1,0 +1,49 @@
+﻿# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Bb]uild/
+[Bb]uilds/
+[Mm]emoryCaptures/
+UserSettings/
+
+# IDE files
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+*.svclog
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python environment and secrets
+.env
+.env.*
+!.env.example
+
+# Raw datasets, backups, and runtime/generated outputs
+LuSNAR/
+UnityExport/
+Backups/
+*.bak
+Processing/
+logs/
+*.log
+*.jsonl

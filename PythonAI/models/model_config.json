@@ -1,0 +1,32 @@
+{
+  "generated": "2026-12-02T10:21:32",
+  "model_name": "lusnar_calibrated_ridge_v1",
+  "weights_file": "C:\\LunarData\\models\\lusnar_monocular_depth_v1.npz",
+  "optional_onnx_path": "C:\\LunarData\\models\\depth_model.onnx",
+  "processing_resolution": [
+    160,
+    160
+  ],
+  "feature_count": 25,
+  "camera_calibration_source": "C:\\LunarData\\camera_to_rover_transform.npy",
+  "training_split": {
+    "dataset": "LuSNAR Moon_1 image0",
+    "total_frames_available": 1094,
+    "train_frames": 120,
+    "test_frames_held_out": 40,
+    "temporal_split_index": 820,
+    "train_valid_pixels": 2274078
+  },
+  "held_out_lusnar_metrics": {
+    "mae_m": 1.9454,
+    "rmse_m": 5.618,
+    "abs_rel": 0.1596,
+    "delta_1_25_pct": 86.99,
+    "delta_1_25_sq_pct": 92.49,
+    "obstacle_precision": 0.7454,
+    "obstacle_recall": 0.9644,
+    "obstacle_f1": 0.8408,
+    "mean_cpu_inference_ms": 35.95
+  },
+  "calibration_disclaimer": "Empirically calibrated against LuSNAR Moon_1 optical-axis ground-truth depth using validated camera pitch (-20 deg) and height (1.5 m). Distances on Unity rendered frames are geometry-calibrated approximations subject to sim-to-real appearance shift unless recalibrated per Unity lighting profile."
+}

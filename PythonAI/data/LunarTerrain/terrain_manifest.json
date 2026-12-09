@@ -1,0 +1,541 @@
+{
+  "generated": "2026-12-02T11:06:02",
+  "source_mesh": "C:\\LunarData\\Processing\\lunar_mesh_improved_02.ply",
+  "coordinate_mapping": {
+    "source_frame": "LuSNAR Rover Native Frame (+X fwd, +Y right, +Z down, RH)",
+    "target_frame": "Unity World Frame (+X right, +Y up, +Z fwd, LH)",
+    "formula": "x_Unity = y_Rover, y_Unity = -z_Rover, z_Unity = x_Rover",
+    "winding_inverted_rh_to_lh": true,
+    "median_unity_face_normal_y": 0.999278,
+    "verification_tests": {
+      "rover_forward_+X_to_unity_+Z": {
+        "rover": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "unity": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "max_error": 0.0,
+        "passed": true
+      },
+      "rover_right_+Y_to_unity_+X": {
+        "rover": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "unity": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "max_error": 0.0,
+        "passed": true
+      },
+      "rover_down_+Z_to_unity_-Y": {
+        "rover": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "unity": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "max_error": 0.0,
+        "passed": true
+      },
+      "rover_up_-Z_to_unity_+Y": {
+        "rover": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "unity": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "max_error": 0.0,
+        "passed": true
+      },
+      "camera_origin_rover_to_unity": {
+        "rover": [
+          1.0,
+          -0.155,
+          -1.5
+        ],
+        "unity": [
+          -0.155,
+          1.5,
+          1.0
+        ],
+        "max_error": 0.0,
+        "passed": true
+      },
+      "camera_optical_axis_pitch_20deg_down": {
+        "rover": [
+          0.939693,
+          0.0,
+          0.34202
+        ],
+        "unity": [
+          0.0,
+          -0.34202,
+          0.939693
+        ],
+        "unity_euler_deg": [
+          20.0,
+          0.0,
+          0.0
+        ],
+        "max_error": 0.0,
+        "passed": true
+      },
+      "winding_inversion_upward_normal": {
+        "rover_normal": [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "unity_normal_after_swap": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "passed": true
+      }
+    }
+  },
+  "camera_in_rover_unity": {
+    "position_unity_m": [
+      -0.155,
+      1.5,
+      1.0
+    ],
+    "euler_unity_deg": [
+      20.0,
+      0.0,
+      0.0
+    ],
+    "fov_deg": 80.0
+  },
+  "terrain_bounds_unity_m": {
+    "min_xyz": [
+      -42.0166,
+      0.0073,
+      1.8449
+    ],
+    "max_xyz": [
+      41.5005,
+      7.1315,
+      64.3968
+    ]
+  },
+  "recommended_rover_spawn_unity": {
+    "position_m": [
+      0.0,
+      0.0707,
+      3.0
+    ],
+    "ground_surface_y_m": 0.0207,
+    "note": "Grounded directly on reconstructed LuSNAR regolith at Z=+3.0 m facing +Z boulders."
+  },
+  "totals": {
+    "chunk_count": 16,
+    "total_visual_triangles": 1527637,
+    "total_collider_triangles": 37795,
+    "collider_reduction_factor": 40.42
+  },
+  "chunks": [
+    {
+      "name": "lunar_chunk_00",
+      "visual_lmesh": "chunks/lunar_chunk_00.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_00_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_00.ply",
+      "visual_vertices": 48323,
+      "visual_triangles": 95539,
+      "collider_vertices": 1200,
+      "collider_triangles": 2199,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -0.9227,
+        0.0123,
+        1.8577
+      ],
+      "bounds_unity_max": [
+        -0.1897,
+        0.0199,
+        2.2405
+      ],
+      "visual_bytes": 2499532,
+      "collider_bytes": 40808
+    },
+    {
+      "name": "lunar_chunk_01",
+      "visual_lmesh": "chunks/lunar_chunk_01.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_01_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_01.ply",
+      "visual_vertices": 48465,
+      "visual_triangles": 95503,
+      "collider_vertices": 1250,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -0.193,
+        0.009,
+        1.8596
+      ],
+      "bounds_unity_max": [
+        0.5605,
+        0.0516,
+        2.231
+      ],
+      "visual_bytes": 2503076,
+      "collider_bytes": 41420
+    },
+    {
+      "name": "lunar_chunk_02",
+      "visual_lmesh": "chunks/lunar_chunk_02.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_02_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_02.ply",
+      "visual_vertices": 48471,
+      "visual_triangles": 95481,
+      "collider_vertices": 1315,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        0.5573,
+        0.0073,
+        1.8449
+      ],
+      "bounds_unity_max": [
+        0.9403,
+        0.0552,
+        3.2409
+      ],
+      "visual_bytes": 2502980,
+      "collider_bytes": 42200
+    },
+    {
+      "name": "lunar_chunk_03",
+      "visual_lmesh": "chunks/lunar_chunk_03.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_03_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_03.ply",
+      "visual_vertices": 48369,
+      "visual_triangles": 95477,
+      "collider_vertices": 1284,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -1.2789,
+        0.0156,
+        1.857
+      ],
+      "bounds_unity_max": [
+        -0.9194,
+        0.1425,
+        3.3275
+      ],
+      "visual_bytes": 2500076,
+      "collider_bytes": 41828
+    },
+    {
+      "name": "lunar_chunk_04",
+      "visual_lmesh": "chunks/lunar_chunk_04.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_04_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_04.ply",
+      "visual_vertices": 48335,
+      "visual_triangles": 95460,
+      "collider_vertices": 1237,
+      "collider_triangles": 2199,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -0.194,
+        0.0128,
+        2.2272
+      ],
+      "bounds_unity_max": [
+        0.561,
+        0.0497,
+        3.2392
+      ],
+      "visual_bytes": 2498920,
+      "collider_bytes": 41252
+    },
+    {
+      "name": "lunar_chunk_05",
+      "visual_lmesh": "chunks/lunar_chunk_05.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_05_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_05.ply",
+      "visual_vertices": 48314,
+      "visual_triangles": 95481,
+      "collider_vertices": 1249,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        0.9356,
+        0.0073,
+        1.8628
+      ],
+      "bounds_unity_max": [
+        2.0291,
+        0.0347,
+        3.2394
+      ],
+      "visual_bytes": 2498584,
+      "collider_bytes": 41408
+    },
+    {
+      "name": "lunar_chunk_06",
+      "visual_lmesh": "chunks/lunar_chunk_06.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_06_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_06.ply",
+      "visual_vertices": 48431,
+      "visual_triangles": 95479,
+      "collider_vertices": 1258,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -2.4062,
+        0.0174,
+        1.8841
+      ],
+      "bounds_unity_max": [
+        -1.2737,
+        0.1962,
+        3.3294
+      ],
+      "visual_bytes": 2501836,
+      "collider_bytes": 41516
+    },
+    {
+      "name": "lunar_chunk_07",
+      "visual_lmesh": "chunks/lunar_chunk_07.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_07_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_07.ply",
+      "visual_vertices": 48251,
+      "visual_triangles": 95416,
+      "collider_vertices": 1214,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -0.9234,
+        0.0163,
+        2.2367
+      ],
+      "bounds_unity_max": [
+        -0.1887,
+        0.0308,
+        3.326
+      ],
+      "visual_bytes": 2496040,
+      "collider_bytes": 40988
+    },
+    {
+      "name": "lunar_chunk_08",
+      "visual_lmesh": "chunks/lunar_chunk_08.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_08_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_08.ply",
+      "visual_vertices": 48357,
+      "visual_triangles": 95474,
+      "collider_vertices": 1248,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -0.1961,
+        0.0195,
+        3.231
+      ],
+      "bounds_unity_max": [
+        1.2793,
+        0.0879,
+        5.9519
+      ],
+      "visual_bytes": 2499704,
+      "collider_bytes": 41396
+    },
+    {
+      "name": "lunar_chunk_09",
+      "visual_lmesh": "chunks/lunar_chunk_09.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_09_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_09.ply",
+      "visual_vertices": 48439,
+      "visual_triangles": 95482,
+      "collider_vertices": 1249,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -1.7495,
+        0.0271,
+        3.3139
+      ],
+      "bounds_unity_max": [
+        -0.1857,
+        0.1596,
+        6.602
+      ],
+      "visual_bytes": 2502096,
+      "collider_bytes": 41408
+    },
+    {
+      "name": "lunar_chunk_10",
+      "visual_lmesh": "chunks/lunar_chunk_10.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_10_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_10.ply",
+      "visual_vertices": 48462,
+      "visual_triangles": 95473,
+      "collider_vertices": 1262,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        1.27,
+        0.0162,
+        3.2313
+      ],
+      "bounds_unity_max": [
+        4.1543,
+        0.0755,
+        5.9557
+      ],
+      "visual_bytes": 2502632,
+      "collider_bytes": 41564
+    },
+    {
+      "name": "lunar_chunk_11",
+      "visual_lmesh": "chunks/lunar_chunk_11.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_11_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_11.ply",
+      "visual_vertices": 48407,
+      "visual_triangles": 95482,
+      "collider_vertices": 1270,
+      "collider_triangles": 2199,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -4.9624,
+        0.0342,
+        3.3191
+      ],
+      "bounds_unity_max": [
+        -1.7385,
+        0.092,
+        6.6091
+      ],
+      "visual_bytes": 2501200,
+      "collider_bytes": 41648
+    },
+    {
+      "name": "lunar_chunk_12",
+      "visual_lmesh": "chunks/lunar_chunk_12.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_12_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_12.ply",
+      "visual_vertices": 48677,
+      "visual_triangles": 95482,
+      "collider_vertices": 1322,
+      "collider_triangles": 2199,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -0.1997,
+        0.0387,
+        5.9077
+      ],
+      "bounds_unity_max": [
+        8.182,
+        0.1473,
+        11.1657
+      ],
+      "visual_bytes": 2508760,
+      "collider_bytes": 42272
+    },
+    {
+      "name": "lunar_chunk_13",
+      "visual_lmesh": "chunks/lunar_chunk_13.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_13_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_13.ply",
+      "visual_vertices": 48720,
+      "visual_triangles": 95472,
+      "collider_vertices": 1361,
+      "collider_triangles": 2200,
+      "contains_labeled_rocks": false,
+      "rock_vertex_count": 0,
+      "bounds_unity_min": [
+        -10.8287,
+        0.0671,
+        6.564
+      ],
+      "bounds_unity_max": [
+        -0.1804,
+        0.2846,
+        14.1485
+      ],
+      "visual_bytes": 2509844,
+      "collider_bytes": 42752
+    },
+    {
+      "name": "lunar_chunk_14",
+      "visual_lmesh": "chunks/lunar_chunk_14.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_14_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_14.ply",
+      "visual_vertices": 49834,
+      "visual_triangles": 95464,
+      "collider_vertices": 2440,
+      "collider_triangles": 3499,
+      "contains_labeled_rocks": true,
+      "rock_vertex_count": 10277,
+      "bounds_unity_min": [
+        -0.2205,
+        0.0819,
+        10.9836
+      ],
+      "bounds_unity_max": [
+        41.5005,
+        6.2302,
+        64.3968
+      ],
+      "visual_bytes": 2540940,
+      "collider_bytes": 71288
+    },
+    {
+      "name": "lunar_chunk_15",
+      "visual_lmesh": "chunks/lunar_chunk_15.lmesh",
+      "collider_lmesh": "chunks/lunar_chunk_15_collider.lmesh",
+      "unity_ply": "ply_unity/lunar_chunk_15.ply",
+      "visual_vertices": 49725,
+      "visual_triangles": 95472,
+      "collider_vertices": 2321,
+      "collider_triangles": 3500,
+      "contains_labeled_rocks": true,
+      "rock_vertex_count": 20982,
+      "bounds_unity_min": [
+        -42.0166,
+        0.1698,
+        13.9098
+      ],
+      "bounds_unity_max": [
+        -0.1706,
+        7.1315,
+        62.1444
+      ],
+      "visual_bytes": 2537984,
+      "collider_bytes": 69872
+    }
+  ]
+}
